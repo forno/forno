@@ -5,10 +5,14 @@
 
 ## ✍️ 現在使用している署名鍵（SSH）
 
-現在、Gitコミットの署名には以下のSSH公開鍵を使用しています。
+現在、Gitコミットの署名には以下の二つのSSH公開鍵を使用しています。
 
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAII/9l1T2w+di4U1kHrbFLDnyOa+K31mxOvqWi3u4BhFL
+```
+
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEU7SGhXHM3t6ImnrGsyLQhgahOj0pIqQoibNtPO0gG5
 ```
 
 この鍵はGitHubアカウントに登録されており、署名付きコミットには「Verified」バッジが表示されます。  
